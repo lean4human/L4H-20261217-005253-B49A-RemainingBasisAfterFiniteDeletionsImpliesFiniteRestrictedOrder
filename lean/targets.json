@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005253-B49A-RemainingBasisAfterFiniteDeletionsImpliesFiniteRestrictedOrder",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "97fe20191354f6c34080d71ddd1e5dd9d55c57cce229f1bc4f1a9313860466c0",
+      "source": {
+        "revision": "9b24d1933668ce9d0129c94368ffcabd09c2e586",
+        "path": "README.md",
+        "sha256": "0cfbc39e32fb246a0a82b51df7cb26adb1a35b4059d3ff5a20ee7572f79709de",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "Printed page 206 (PDF page 4), concluding remarks, item 3(iv), second question.",
+        "prior_credit": "Daniel Veljjanoski proved the implication under positive lower density."
+      },
+      "reading": {
+        "en": {
+          "statement": "Suppose that for every finite set $F\\subseteq\\mathbb N$, the set $A\\setminus F$ is an asymptotic additive basis. Its ordinary order may depend on $F$. Must $A$ have finite restricted order?",
+          "title": "Does remaining a basis after every finite deletion imply finite restricted order?",
+          "value": "This asks whether preserving the basis property under every finite deletion suffices for bounded-length representations by distinct summands."
+        },
+        "zh": {
+          "statement": "假设对每个有限集合 $F\\subseteq\\mathbb N$，集合 $A\\setminus F$ 都是渐近加法基，其普通阶可以随 $F$ 而改变。那么 $A$ 是否一定具有有限限制阶？",
+          "title": "任意有限删除后仍为加法基能否推出有限限制阶？",
+          "value": "这个问题考察，任意有限删除后仍为加法基这一性质，是否足以保证用个数有统一上界的互异加数来表示每个充分大的整数。"
+        }
+      }
+    }
+  }
 }
